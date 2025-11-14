@@ -40,7 +40,7 @@ async def startup_event():
 
 @app.get("/health")
 async def health():
-    """Health check endpoint"""
+    """Health check endpoint""" 
     return {
         "status": "healthy",
         "model_loaded": scorer is not None
