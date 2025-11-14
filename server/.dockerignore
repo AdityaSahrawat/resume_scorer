@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.Python
+*.so
+.env
+.venv
+venv/
+env/
+res_jd/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+*.log
+
+# Model cache (will download in Docker)
+.cache/
+models/
+
+# Documentation
+README.md
+*.md
+test.py
+test_api.py
+
+# Git
+.git/
+.gitignore
+
+# Temporary
+temp/
+tmp/
+*.tmp
+*.pdf
+*.csv
